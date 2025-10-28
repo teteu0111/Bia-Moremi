@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bia Moremi — Brafrika Afroturismo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f1724;
+      --card: #0b1220aa;
+      --accent: #f6c84c;
+      --muted: #cbd5e1;
+      --glass: rgba(255,255,255,0.06);
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg,#07101a 0%, #0f1724 60%);
+      color: #e6eef8;
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 28px;
+      backdrop-filter: blur(6px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-bottom: 1px solid rgba(255,255,255,0.03);
+    }
+    .brand { display: flex; gap: 14px; align-items: center; }
+    .logo {
+      width: 52px; height: 52px; border-radius: 12px;
+      background: linear-gradient(135deg,var(--accent),#ff7b7b);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; color: #08203a; font-family: 'Playfair Display', serif; font-size: 18px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+    }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 18px; font-weight: 600; }
+    nav a:hover { color: #fff; }
+    .container { max-width: 1100px; margin: 36px auto; padding: 0 20px; }
+    .hero { display: grid; grid-template-columns: 1fr 420px; gap: 28px; align-items: center; margin-top: 12px; }
+    .hero-card { background: rgba(255,255,255,0.03); padding: 28px; border-radius: 18px; box-shadow: 0 10px 30px rgba(2,6,23,0.6); }
+    h1 { font-family: 'Playfair Display', serif; font-size: 40px; margin: 0 0 12px; color: #fff; }
+    p.lead { color: var(--muted); margin: 0 0 18px; }
+    .cta { display: inline-block; padding: 12px 18px; border-radius: 12px; background: linear-gradient(90deg,var(--accent),#ff8b61); color: #05111a; font-weight: 700; text-decoration: none; }
+    .photo { border-radius: 18px; overflow: hidden; box-shadow: 0 12px 30px rgba(2,6,23,0.6); }
+    .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    section { margin-top: 40px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 18px; }
+    .card { background: var(--card); padding: 18px; border-radius: 12px; }
+    .tag { display: inline-block; background: rgba(255,255,255,0.05); padding: 6px 10px; border-radius: 999px; font-weight: 600; color: var(--muted); font-size: 13px; }
+    footer { margin: 48px 0 28px; color: var(--muted); text-align: center; }
+    @media (max-width:900px){ .hero{grid-template-columns:1fr;} .photo{order:-1} h1{font-size:32px;} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">BM</div>
+      <div>
+        <div style="font-weight:700">Bia Moremi</div>
+        <div style="font-size:12px;color:var(--muted)">Fundadora da Brafrika</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#sobre">História</a>
+      <a href="#brafrika">A Brafrika</a>
+      <a href="#servicos">O que fazemos</a>
+      <a href="#publico">Para quem</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="hero">
+      <div class="hero-card">
+        <h1>Bia Moremi — Conectando o Brasil à África através do afroturismo</h1>
+        <p class="lead">Fundadora da <strong>Brafrika</strong>, Bia Moremi cria experiências que unem propósito, cultura e diversão. Suas viagens celebram a ancestralidade e a história da população negra de forma urbana e contemporânea.</p>
+        <a class="cta" href="#servicos">Conheça os serviços</a>
+      </div>
+      <div class="photo">
+        <picture>
+          <!-- imagens com diferentes larguras -->
+          <source srcset="https://images.unsplash.com/photo-1503342217505-b0a15b4c1f02?auto=format&fit=crop&w=1200&q=60" media="(min-width:900px)">
+          <source srcset="https://images.unsplash.com/photo-1503342217505-b0a15b4c1f02?auto=format&fit=crop&w=800&q=60" media="(min-width:600px)">
+          <img src="https://images.unsplash.com/photo-1503342217505-b0a15b4c1f02?auto=format&fit=crop&w=900&q=60" alt="Bia Moremi com grupo em viagem" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
+        </picture>
+        <!-- fallback simples (aparece se a imagem falhar) -->
+        <div class="photo-fallback" style="display:none;padding:28px;text-align:center;">
+          <svg width="140" height="140" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-bottom:12px;">
+            <rect width="24" height="24" rx="4" fill="#f6c84c"/>
+            <path d="M12 12c1.657 0 3-1.343 3-3S13.657 6 12 6s-3 1.343-3 3 1.343 3 3 3zM6 18a6 6 0 0112 0H6z" fill="#08203a"/>
+          </svg>
+          <div style="font-weight:700;color:#fff">Bia Moremi &amp; grupo</div>
+          <div style="color:var(--muted);font-size:13px">Imagem indisponível — conteúdo sobre experiências e viagens</div>
+        </div>
+      </div>
+    </div>
+
+    <section id="sobre">
+      <h2 style="font-family:'Playfair Display',serif">A história de Bia Moremi</h2>
+      <p>Bia Moremi é formada em Química e trabalhou em laboratório até descobrir sua verdadeira missão: conectar pessoas negras às suas raízes. Em 2018, durante uma festa de hip hop em São Paulo, uma conversa com um amigo africano acendeu a ideia que mudaria sua vida: criar uma agência que levasse brasileiros ao continente africano para vivenciar suas origens.</p>
+      <p>Assim nasceu a <strong>Brafrika</strong> — nome que une <em>Brasil</em> e <em>África</em>. Durante um ano, Bia se dedicou à ideia enquanto ainda trabalhava no laboratório, estudando sobre empreendedorismo e abrindo a empresa. Em apenas três meses, a Brafrika já ganhava destaque em podcasts e eventos de afroturismo.</p>
+      <p>Com a chegada da pandemia, as viagens foram suspensas e a agência precisou se reinventar. Bia passou a oferecer aulas e experiências educativas sobre ancestralidade e cultura africana, incentivando o autoconhecimento por meio de testes de DNA e tradições locais. Após a pandemia, ela retomou as viagens e transformou a Brafrika em uma referência em afroturismo divertido, cultural e transformador.</p>
+    </section>
+
+    <section id="brafrika">
+      <h2 style="font-family:'Playfair Display',serif">Sobre a Brafrika</h2>
+      <p>A <strong>Brafrika</strong> é uma agência de turismo e intercâmbio que conecta o Brasil e a África por meio de experiências culturais, educacionais e corporativas. Seu propósito é fortalecer a ancestralidade e promover encontros transformadores entre pessoas, negócios e culturas.</p>
+      <p>Ela atua em quatro grandes áreas:</p>
+      <ul>
+        <li>🌍 <strong>Viagens culturais</strong> — experiências imersivas na África com foco em ancestralidade e história.</li>
+        <li>🎓 <strong>Intercâmbio na África do Sul</strong> — programas de aprendizado de inglês e vivência internacional.</li>
+        <li>💼 <strong>Viagens corporativas (B2B)</strong> — consultoria, operação e planejamento estratégico para empresas.</li>
+        <li>🧬 <strong>DNAFRO</strong> — serviço de testes de DNA que ajuda pessoas a conhecerem suas origens africanas.</li>
+      </ul>
+    </section>
+
+    <section id="servicos">
+      <h2 style="font-family:'Playfair Display',serif">O que fazemos</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Afroturismo Cultural</h3>
+          <p>Viagens que contam a história da população negra por meio da cultura, arte e vivência local. Uma imersão real e divertida.</p>
+        </div>
+        <div class="card">
+          <h3>Intercâmbio na África do Sul</h3>
+          <p>Aprenda inglês enquanto vive a cultura africana. Programas de estudo com acompanhamento e suporte da equipe Brafrika.</p>
+        </div>
+        <div class="card">
+          <h3>Viagens Corporativas</h3>
+          <p>Consultoria e operação de viagens com propósito: unindo cultura, negócios e networking afrocentrado.</p>
+        </div>
+        <div class="card">
+          <h3>DNAFRO</h3>
+          <p>Autoconhecimento através da genética: descubra suas origens e conheça a cultura dos seus antepassados.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="publico">
+      <h2 style="font-family:'Playfair Display',serif">Para quem é a Brafrika?</h2>
+      <p>A Brafrika é feita para quem quer viver experiências com significado. Nosso público é diverso, mas com um ponto em comum: o desejo de se reconectar com suas raízes e fortalecer sua identidade.</p>
+      <ul>
+        <li>✈️ Pessoas negras e afrodescendentes interessadas em conhecer a África de forma autêntica.</li>
+        <li>🎓 Jovens e estudantes que buscam intercâmbio cultural e aprendizado internacional.</li>
+        <li>💼 Empresas e marcas que valorizam diversidade e buscam projetos de viagem com propósito.</li>
+        <li>🧬 Pessoas que desejam descobrir suas origens através de testes de DNA e vivências culturais.</li>
+      </ul>
+    </section>
+
+    <section id="contato">
+      <h2 style="font-family:'Playfair Display',serif">Fale com a Brafrika</h2>
+      <p>Quer conhecer mais sobre as viagens, intercâmbios ou parcerias? Envie uma mensagem — a equipe Brafrika vai adorar conversar com você!</p>
+      <form onsubmit="event.preventDefault(); alert('Mensagem enviada!');" style="display:grid;gap:10px;max-width:600px;">
+        <input type="text" placeholder="Seu nome" required style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+        <input type="email" placeholder="Seu e-mail" required style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+        <textarea placeholder="Sua mensagem" rows="4" style="padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+        <button style="padding:12px;border-radius:10px;border:0;font-weight:700;background:linear-gradient(90deg,var(--accent),#ff8b61);cursor:pointer">Enviar</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© <strong>Bia Moremi</strong> | Brafrika Afroturismo — Conectando culturas, negócios e ancestralidade</p>
+    </footer>
+  </main>
+</body>
+</html>
+
